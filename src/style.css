@@ -1,0 +1,614 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+/* Loader */
+.loader {
+  border: 8px solid #e9ecf3;
+  border-top: 8px solid #4c6ef5;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+  margin: 350px auto;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Navigation */
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #4c6ef5, #5f3dc4);
+  padding: 12px 20px;
+  color: white;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 25px;
+  padding: 6px 14px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.find-friends {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  margin-left: 8px;
+}
+
+.find-friends:focus {
+  outline: none;
+}
+
+.search-icon {
+  width: 18px;
+  height: 18px;
+  opacity: 0.7;
+  color: #333;
+}
+
+.luka-img {
+  height: 48px;
+  width: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+/* Main */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Profile section */
+.profile-section {
+  width: 80%;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.user-img_profile-section {
+  height: 180px;
+  width: 180px;
+  position: absolute;
+  top: -200px;
+  left: 0;
+  object-fit: cover;
+  border: 3px solid #4c6ef5;
+  border-radius: 50%;
+}
+
+.bacground-img-box {
+  width: 100%;
+  height: 320px;
+}
+
+.background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding-top: 55px;
+  padding-bottom: 25px;
+  background-color: white;
+  border: 1px solid #4c6ef5;
+  border-top: none;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.user-info-mini-box {
+  position: relative;
+  text-align: center;
+  width: 190px;
+}
+
+.user-name {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.user-adres {
+  font-size: 15px;
+  color: #666;
+}
+
+/* New post */
+.new-post {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.post-form {
+  display: flex;
+  width: 600px;
+  background-color: white;
+  padding: 8px;
+  border-radius: 15px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+}
+
+.post-input {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 16px;
+  border: none;
+  background-color: #f4f6f9;
+  border-radius: 10px;
+}
+
+.post-input:focus {
+  outline: 2px solid #4c6ef5;
+}
+
+.submit-btn {
+  background-color: #4c6ef5;
+  color: white;
+  font-weight: 600;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 10px;
+  margin-left: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #364fc7;
+}
+
+/* Friends and comments */
+.friends-section {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  background-color: #f8f9ff;
+  padding: 20px 0;
+}
+
+/* Friends */
+.friends {
+  border-radius: 12px;
+  padding: 15px;
+  background-color: #fff;
+  width: 450px;
+  height: 370px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+}
+
+.friends-list {
+  justify-content: space-evenly;
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+h4 {
+  font-size: 24px;
+  margin: 8px 25px;
+}
+
+.number_of_friends {
+  font-size: 16px;
+  margin-left: 25px;
+  margin-bottom: 20px;
+}
+
+.friend {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.friend-paragraph {
+  font-size: 12px;
+}
+
+.friend-img {
+  height: 100px;
+  width: 123px;
+  align-self: center;
+  justify-self: center;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Posts */
+.posts {
+  list-style-type: none;
+}
+
+.post-item {
+  width: 520px;
+  background-color: white;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+}
+
+.post-owner-info {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.img-post_owner {
+  height: 50px;
+  width: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.name_date-box {
+  display: flex;
+  flex-direction: column;
+  margin-left: 8px;
+}
+
+.post-owner-name {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.post-date {
+  font-size: 12px;
+  color: #888;
+}
+
+.post-text {
+  margin: 16px 0;
+  width: 90%;
+  font-size: 20px;
+  font-weight: 500;
+  overflow-wrap: break-word;
+  color: #333;
+}
+.likes-paragraph {
+  font-size: 12.5px;
+}
+.likes-comments-number {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+}
+
+.img-profile_small {
+  height: 50px;
+  width: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.comments-paragraph {
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.comments-paragraph:hover {
+  color: #4c6ef5;
+}
+
+/* Buttons */
+.post-btn {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0 16px;
+  width: 100%;
+}
+
+.icon-btn {
+  color: #fff;
+  width: 20px;
+  height: 20px;
+}
+
+.comment-btn,
+.like-btn {
+  color: #f4f6f9;
+  display: flex;
+  gap: 10px;
+  width: 49%;
+  align-items: center;
+  justify-content: center;
+  background-color: #4c6ef5;
+  height: 27px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+  border: none;
+}
+
+.comment-btn:hover,
+.like-btn:hover {
+  background-color: #364fc7;
+}
+
+/* Add comment */
+.add-comment {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.comment-form {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+}
+
+.write-comment-input {
+  background-color: #f4f6f9;
+  padding-left: 9px;
+  margin-left: 8px;
+  height: 32px;
+  width: 70%;
+  font-size: 14px;
+  border: none;
+  border-radius: 15px;
+}
+
+.write-comment-input:focus {
+  outline: 2px solid #4c6ef5;
+}
+
+.add-comment-btn {
+  background-color: #4c6ef5;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100px;
+  border-radius: 8px;
+  margin: 0px 8px;
+  border: none;
+  transition: 0.3s;
+}
+
+.add-comment-btn:hover {
+  background-color: #364fc7;
+}
+
+.comments-list {
+  list-style: none;
+  padding-left: 16px;
+}
+
+.comment-img {
+  border-radius: 50%;
+  height: 45px;
+  width: 45px;
+  object-fit: cover;
+}
+
+.comment-item {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.comment-info {
+  padding-left: 15px;
+  width: 80%;
+}
+
+.comment-owner {
+  font-size: 14px;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.comment-text {
+  font-size: 13px;
+  background-color: #f0f2ff;
+  border-radius: 14px;
+  overflow-wrap: break-word;
+  padding: 6px 19px;
+}
+.comment_minibox {
+  position: relative;
+}
+.pencil-icon {
+  width: 15px;
+  height: 15px;
+  color: #333;
+}
+.pencil-icon:hover {
+  color: #ff6347;
+}
+.comment_btn_edit {
+  cursor: pointer;
+  width: 0px;
+
+  border: none;
+  position: absolute;
+  top: 6px;
+  right: 20px;
+}
+.edit-my-comment {
+  background-color: #f0f2ff;
+  width: 90%;
+  border: 1px solid #333;
+  height: 100%;
+  padding-left: 2px;
+}
+.comment-actions {
+  position: relative;
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+}
+
+.like-btn_comment {
+  background-color: white;
+  border: none;
+}
+.heart-icon {
+  color: #ff6347;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+.comment-stats {
+  font-size: 12px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.likes-count:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.whoLike {
+  width: 140px;
+  text-wrap: wrap;
+  color: #fdfdfd;
+  position: absolute;
+  font-size: 9px;
+  top: 1px;
+  right: 90px;
+  background-color: #4c6ef5;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.btn-edit {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: white;
+  border: none;
+  font-size: 20px;
+  background-color: #4c6ef5;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-edit:hover {
+  background-color: #364fc7;
+}
+
+.post-text-box {
+  display: flex;
+  align-items: center;
+}
+
+.text-edited {
+  color: #d31e1e;
+  font-weight: 700;
+}
+
+.finish-edit,
+.cancel-btn {
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  background-color: #4c6ef5;
+  color: white;
+  margin-left: 10px;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.edit-form {
+  width: 100%;
+}
+
+.edit-input {
+  overflow-wrap: break-word;
+  color: #333;
+  margin: 17px 0px;
+  font-size: 20px;
+  font-weight: 500;
+  width: 80%;
+}
+
+.edit-input:focus {
+  outline-color: #4c6ef5;
+}
+.correct {
+  width: 19px;
+  margin-top: 2px;
+}
+.cancel {
+  width: 20px;
+  margin-top: 2px;
+}
+/*.comment-stats:hover .whoLike {
+  display: block;
+}*/
+.friends_list {
+  list-style: none;
+  position: absolute;
+  top: 60px;
+  left: 20px;
+  background-color: #fff;
+  border-radius: 16px;
+  min-width: 230px;
+}
+.friend_box {
+  display: flex;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  gap: 8px;
+}
+.friend_box:hover {
+  background-color: #e9ecf3;
+}
+.friend_img {
+  border-radius: 50%;
+  height: 50px;
+  width: 50px;
+  object-fit: cover;
+}
+.friend_name {
+  font-size: 18px;
+  align-self: center;
+  color: #333;
+}
+
+.hidden {
+  display: none;
+}
